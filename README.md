@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Daniel Fridman
-- 🌱 I’m currently studying Mathematics and Computer Science in Ariel University
+- 🌱 I’m B.Sc. Graduate in Computer Science & Mathematics | Software Developer
 - 📫 How to reach me https://www.linkedin.com/in/daniel-fridman1/
 
 <!---
